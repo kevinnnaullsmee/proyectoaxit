@@ -1,0 +1,605 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.top-bar {
+    background-color: black;
+    color: white;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    padding: 10px;  
+}
+.top-bar img {
+    width: 100px;
+    margin-left: 150px;
+}
+.menu-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-left: 800px;
+    justify-content: space-around;
+}
+.menu-list a {
+   text-decoration: none;
+   color: gray;
+   font-weight: bold;
+}
+
+.hero {
+    background-image: url('../images/headerBg.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    height: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 200px;
+    box-sizing: border-box;
+}
+.hero-left img {
+    width: 100px;
+    height: auto;
+}
+.hero-left h2 {
+    font-size: 40px;
+    font-weight: lighter;
+    margin-bottom: 20px;
+    width: 600px;
+}
+.hero-left .parrafo {
+    color: #BABABB;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+.hero-left .btn-download {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.hero-right .signup-box {
+    background-color: white;
+    color: black;
+    width: 450px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.signup-box h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f7f7f7;
+    padding: 15px;
+}
+.signup-box h3 span {
+    color: #ff9c4a;
+}
+.signup-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-top: none; 
+    font-size: 14px;
+    outline: none;
+}
+.signup-box .btn-start {
+    background-color: #ff9c4a;
+    color: white;
+    border: none;
+    padding: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+.signup-box .btn-start:hover {
+    background-color: #ff9c4a;
+}
+
+.networks {
+    padding: 20px 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.networks h2 {
+    margin: 0;
+    font-size: 22px;
+}
+.networks p {
+    color: #777;
+    font-size: 15px;
+    width: 500px;
+}
+.icons {
+    display: flex;
+    gap: 40px;
+}
+.icons img {
+    width: 50px;
+    height: auto;
+    opacity: 0.4;
+    transition: opacity 0.3s;
+    cursor: pointer;
+}
+.icons img:hover {
+    opacity: 0.8;
+}
+.tabs-section {
+    display: flex;
+    background-color: #f5f5f5;
+}
+.tab-buttons {
+    display: block;
+    gap: 10px;
+    margin: 100px 200px;
+    width: 100px;
+}
+.tab-active {
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    background-color: #ff9c4a;
+}
+.tab-secondary {
+    background-color: #333;
+}
+.tab-secondarys {
+    background-color: #333;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius:  4px;
+}
+.tab-buttons h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px; 
+    color: white;
+}
+.tab-buttons div {
+    padding: 10px 10px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    width: 100px;
+    height: 100px; 
+}
+.tab-info {
+    display: block;
+    width: 500px;
+    height: 300px;
+    padding: 80px 10px;
+}
+.tab-info h3 {
+    font-size: 25px;
+    margin-bottom: 50px;    
+}
+.tab-info p {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 20px;
+}
+.tab-info .btn-download {
+    background-color: #ff9c4a;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+.tab-image {
+    margin-left: 100px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 200px;
+}
+
+.features {
+    display: flex;
+}
+.feature-image {
+    padding: 100px 400px 0 200px;
+}
+.feature-content {
+    max-width: 500px;
+    margin-top: 70px;
+    margin-bottom: 200px;
+}
+.feature-content .extra-text{
+    font-size: 16px;
+    color: #777;
+}
+.highlight {
+    color: #ff9c4a;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+}
+.highlightgry {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0;
+}
+.item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.item img {
+    width: 50px;
+    height: auto;
+    margin-right: 30px;
+}
+.item p {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+.text h4 {
+    font-size: 19px;
+    font-weight: lighter;
+    margin: 0;
+}
+
+.standard-block {
+    display: flex;
+    justify-content: space-around;
+    padding: 150px 120px 150px 40px;
+    background-color: #f7f7f7;
+}
+.standard-block .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width: 600px;
+}
+.standard-block .content .extra-text{
+    font-size: 16px;
+    color: #777;
+}
+.standard-block .extra-text {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.why-awesome {
+    padding: 10px 100px 100px 100px; 
+}
+.heading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+}
+.heading .parrafo{
+     font-size: 16px;
+     color: #777;
+}
+.heading h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5em;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+.awesome-cards {
+    display: flex;
+    gap: 100px;
+    padding: 100px 200px;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+}
+.card p{
+    font-size: 16px;
+    color: #777;
+    text-align: center;
+}
+.precio {
+    background-color: #f7f7f7;
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.precio h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5em;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+.precio .parrafo {
+    font-size: 16px;
+    color: #777;
+}
+.planes {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+.plan {
+    background: #fff;
+    border: 1px solid #ddd;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+.plan-header {
+    background: #333;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;     
+}
+.plan-price {
+    background: #333;
+    color: white;
+    padding: 20px;
+    border-top: 1px solid #777;
+    border-bottom: 4px solid #ff9c4a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;  
+}
+.plan-price .amount {
+    font-size: 70px;
+    font-weight: bold;
+    margin-top: -6px;
+    margin-bottom: -1px;
+}
+.plan-price .period {
+    font-style: italic;
+    margin-top: 5px;
+    color: #A5A5A5;
+}
+.popular {
+    background: #ff9c4a;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: 14px;
+    text-align: center;
+}
+.plan-features {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;    
+}
+.plan-features li {
+    padding: 15px;
+    border-top: 2px solid #eee;
+    font-size: 14px;
+    color: #333;
+}
+
+.testimonios {
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.testimonios h3 {
+    font-size: 2.5em;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+.testimonios .highlight {
+    display: block;
+    margin: 10px auto;
+    color: #ff9c4a;
+    font-weight: bold;
+    font-size: 20px;
+}
+.testimonios .parrafo {
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 50px;
+}
+.opiniones {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 0;
+}
+.opinion {
+    background: url('../images/textBubble.png') no-repeat center top;
+    background-size: contain;
+    width: 300px;
+    min-height: 140px;
+    padding: 40px 20px 40px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    color: #777;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.persona {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 18px;
+    margin-top: 15px;
+}
+.persona img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.persona div {
+    text-align: left;
+}
+.persona h4 {
+    margin: 0;
+    font-weight: bold;
+}
+.persona p {
+    margin: 0;
+    font-size: 13px;
+    color: #777;
+}
+
+.stylish {
+    background: url('../images/bg2.png') no-repeat center center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+.stylish .overlay {
+    background: rgba(0,0,0,0.6);
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.stylish .overlay h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5em;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+.stylish p{
+    font-size: 16px;
+    color: #B7B6B1;
+    margin-bottom: 20px;
+}
+.stylish button {
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.contacto {
+    padding: 100px 200px;
+    text-align: center;
+}
+.contacto h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2em;
+    font-weight: 400;
+}
+.contacto .descripcion {
+    color: #777;
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+.form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form-grid {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+.form-left,
+.form-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.form-contacto input,
+.form-contacto textarea {
+    padding: 12px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    width: 100%;
+    font-size: 14px;
+    outline: none;
+}
+.form-contacto textarea {
+    resize: none;
+    min-height: 180px;
+}
+.form-contacto .botonn {
+    background-color: #ff9c4a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 3px;
+    margin: 30px auto 0 auto;
+    display: block;
+    font-weight: 300;
+}
+
+.footer {
+    background: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+.footer p{
+    color: #777;
+    margin-top: 30px;
+    margin-bottom: 0px;
+    font-size: 13px;
+}
+.footer-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 15px;
+}
+.footer-logos img {
+    width: 30px;
+    height: auto;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+.footer-logos img:hover {
+    opacity: 1;
+}
